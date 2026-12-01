@@ -146,3 +146,7 @@ reports/         figures/, tables/, RESULTS.md, metrics.json
 
 - Makridakis, S., Spiliotis, E. & Assimakopoulos, V. (2022). *M5 accuracy competition: Results, findings, and conclusions.* International Journal of Forecasting.
 - Syntetos, A. & Boylan, J. (2005). *The accuracy of intermittent demand estimates.* International Journal of Forecasting.
+
+## Author
+
+Built by [Kumbirai Muhwati](https://kmuhwati.github.io/). More projects, including two with live demos, are on the portfolio.
